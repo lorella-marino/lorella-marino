@@ -53,12 +53,15 @@ Sono una **Junior Front-end Developer** e **Graphic & Web Designer** 👩🏻‍
 ## 🎨 Graphic & Web Design
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Adobe InDesign](https://img.shields.io/badge/InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/Adobe_XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![InDesign](https://img.shields.io/badge/InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![Affinity](https://img.shields.io/badge/Affinity-7E4DD2?style=for-the-badge&logo=affinity&logoColor=white)
+![Adobe Firefly](https://img.shields.io/badge/Firefly-FF0066?style=for-the-badge&logo=adobefirefly&logoColor=white)
+![Procreate](https://img.shields.io/badge/Procreate-1BB6C9?style=for-the-badge&logo=procreate&logoColor=white)
+![KeyShot](https://img.shields.io/badge/KeyShot-000000?style=for-the-badge&logoColor=white)
+![Filmora](https://img.shields.io/badge/Filmora-00A8E8?style=for-the-badge&logo=filmora&logoColor=white)
+![Balsamiq](https://img.shields.io/badge/Balsamiq-CC0000?style=for-the-badge&logo=balsamiq&logoColor=white)
 
 ---
 
