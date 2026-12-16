@@ -1,7 +1,8 @@
 # Piacere, sono Lorella 👋🏻
 
 Sono una **Junior Front-end Developer** e **Graphic & Web Designer** 👩🏻‍💻 con esperienza in **UX/UI**, **grafica** e **sviluppo web**.  
-<br>Precisa, creativa e attenta ai dettagli, progetto soluzioni **funzionali**, **accessibili** ed **esteticamente curate**, unendo design e sviluppo.
+<br>
+Precisa, creativa e attenta ai dettagli, progetto soluzioni **funzionali**, **accessibili** ed **esteticamente curate**, unendo design e sviluppo.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lorella-marino)
 
@@ -43,6 +44,8 @@ Sono una **Junior Front-end Developer** e **Graphic & Web Designer** 👩🏻‍
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![IntelliJ](https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
@@ -57,20 +60,41 @@ Sono una **Junior Front-end Developer** e **Graphic & Web Designer** 👩🏻‍
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 ![InDesign](https://img.shields.io/badge/InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![Adobe Firefly](https://img.shields.io/badge/Firefly-FF0066?style=for-the-badge&logo=adobefirefly&logoColor=white)
+![Adobe Firefly](https://img.shields.io/badge/Firefly-FF0066?style=for-the-badge&logo=adobe&logoColor=white)
 ![Procreate](https://img.shields.io/badge/Procreate-1BB6C9?style=for-the-badge&logo=procreate&logoColor=white)
 ![KeyShot](https://img.shields.io/badge/KeyShot-000000?style=for-the-badge&logoColor=white)
 ![Filmora](https://img.shields.io/badge/Filmora-00A8E8?style=for-the-badge&logo=filmora&logoColor=white)
 ![Balsamiq](https://img.shields.io/badge/Balsamiq-CC0000?style=for-the-badge&logo=balsamiq&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white)
 
 ---
 
 ## 🤖 AI
 
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-4285F4?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
-![Copilot](https://img.shields.io/badge/Copilot-0078D4?style=for-the-badge&logo=github&logoColor=white)
-![Firefly](https://img.shields.io/badge/Firefly-FF0066?style=for-the-badge&logo=adobefirefly&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable-F472B6?style=for-the-badge&logo=figma&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/Copilot-0078D4?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Adobe Firefly](https://img.shields.io/badge/Firefly-FF0066?style=for-the-badge&logo=adobe&logoColor=white)
+![Lovable](https://img.shields.io/badge/Lovable-F472B6?style=for-the-badge&logo=lovable&logoColor=white)
+![Kling AI](https://img.shields.io/badge/Kling_AI-FF4906?style=for-the-badge&logoColor=white)
+![Google Flow](https://img.shields.io/badge/Google_Flow-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+---
+
+## 🧊 Software CAD
+
+![AutoCAD](https://img.shields.io/badge/AutoCAD-CC0000?style=for-the-badge&logo=autodesk&logoColor=white)
+![Rhinoceros](https://img.shields.io/badge/Rhino-00ABA9?style=for-the-badge&logo=rhinoceros&logoColor=white)
+![Fusion 360](https://img.shields.io/badge/Fusion_360-F25022?style=for-the-badge&logo=autodesk&logoColor=white)
+![Creo Parametric](https://img.shields.io/badge/Creo_Parametric-1A1A1A?style=for-the-badge&logoColor=white)
+![3ds Max](https://img.shields.io/badge/3ds_Max-107C10?style=for-the-badge&logo=autodesk&logoColor=white)
+
+---
+
+## 📄 Suite Office
+
+![Microsoft Word](https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Microsoft PowerPoint](https://img.shields.io/badge/PowerPoint-D24726?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
